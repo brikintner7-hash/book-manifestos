@@ -11,4 +11,4 @@ A lightweight public website introducing *The Bridge of Meaning* and *The Agency
 
 ## Publishing
 
-The site is plain HTML and CSS; it has no build step or runtime dependencies. The GitHub Actions workflow in `.github/workflows/pages.yml` deploys the repository root to GitHub Pages on pushes to `main` and on manual runs.
+The site is plain HTML and CSS; it has no build step or runtime dependencies. The GitHub Actions workflow in `.github/workflows/pages.yml` enables GitHub Pages and deploys the repository root on pushes to `main` and on manual runs.
